@@ -1,0 +1,72 @@
+[
+  {
+    "skill": "communication",
+    "questions": [
+      "Bạn có tự tin khi trình bày ý tưởng kỹ thuật phức tạp cho người không chuyên không?",
+      "Bạn có thường xuyên chủ động trao đổi với đồng nghiệp/giảng viên về tiến độ công việc hoặc vướng mắc không?"
+    ]
+  },
+  {
+    "skill": "teamwork",
+    "questions": [
+      "Bạn thường phối hợp tốt khi làm việc nhóm trong các dự án lập trình?",
+      "Khi có mâu thuẫn trong nhóm về cách tiếp cận kỹ thuật, bạn tìm giải pháp chung thay vì tránh né hay bảo vệ ý kiến cá nhân tuyệt đối?"
+    ]
+  },
+  {
+    "skill": "problem_solving",
+    "questions": [
+      "Khi gặp một lỗi khó trong code, bạn thường bình tĩnh phân tích nguyên nhân thay vì hoảng loạn không?",
+      "Bạn có hay tìm nhiều giải pháp thay thế (ví dụ: thuật toán, cấu trúc dữ liệu khác) trước khi chọn một để giải quyết vấn đề không?"
+    ]
+  },
+  {
+    "skill": "logical_thinking",
+    "questions": [
+      "Bạn có thể dễ dàng phân tích một hệ thống thành các thành phần nhỏ hơn và hiểu mối quan hệ giữa chúng không?",
+      "Khi viết code, bạn có thường xuyên suy nghĩ về các trường hợp biên và ngoại lệ không?"
+    ]
+  },
+  {
+    "skill": "adaptability",
+    "questions": [
+      "Bạn có cảm thấy thoải mái khi học một ngôn ngữ lập trình hoặc framework mới trong thời gian ngắn không?",
+      "Khi yêu cầu dự án thay đổi đột ngột, bạn có thể nhanh chóng thích nghi và điều chỉnh công việc không?"
+    ]
+  },
+  {
+    "skill": "self_learning",
+    "questions": [
+      "Bạn có thường xuyên tự tìm hiểu về các công nghệ mới hoặc kiến thức chuyên sâu ngoài chương trình học không?",
+      "Khi gặp một vấn đề kỹ thuật mà bạn chưa biết cách giải quyết, bạn có chủ động tìm kiếm tài liệu, hỏi cộng đồng hoặc đọc mã nguồn không?"
+    ]
+  },
+  {
+    "skill": "attention_to_detail",
+    "questions": [
+      "Bạn có cẩn thận kiểm tra từng dòng code, tên biến, hoặc cấu hình để tránh các lỗi nhỏ không?",
+      "Khi debug, bạn có chú ý đến từng chi tiết nhỏ trong thông báo lỗi hoặc hành vi của chương trình không?"
+    ]
+  },
+  {
+    "skill": "time_management",
+    "questions": [
+      "Bạn có thể lập kế hoạch và ưu tiên công việc để hoàn thành các task lập trình đúng thời hạn không?",
+      "Khi có nhiều dự án hoặc bài tập cùng lúc, bạn có quản lý thời gian hiệu quả để không bị quá tải không?"
+    ]
+  },
+  {
+    "skill": "critical_thinking",
+    "questions": [
+      "Bạn có thường xuyên đặt câu hỏi về các giải pháp sẵn có và tìm cách cải thiện chúng không?",
+      "Trước khi chấp nhận một lời khuyên hoặc phương pháp lập trình, bạn có tự đánh giá tính hiệu quả và phù hợp của nó không?"
+    ]
+  },
+  {
+    "skill": "creativity_innovation",
+    "questions": [
+      "Bạn có thường xuyên nghĩ ra những cách tiếp cận độc đáo hoặc mới lạ để giải quyết các bài toán lập trình không?",
+      "Trong các dự án cá nhân, bạn có thích thử nghiệm các ý tưởng mới hoặc kết hợp các công nghệ khác nhau không?"
+    ]
+  }
+]

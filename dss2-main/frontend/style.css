@@ -1,0 +1,565 @@
+/* =========================================================
+   Biến CSS - Dễ dàng tùy chỉnh
+   ========================================================= */
+:root {
+  --primary-color: #007bff; /* Màu chủ đạo (ví dụ: xanh dương) */
+  --secondary-color: #6c757d; /* Màu phụ (ví dụ: xám) */
+  --accent-color: #28a745; /* Màu nhấn (ví dụ: xanh lá cây) */
+  --text-color: #333; /* Màu chữ chính */
+  --light-text-color: #666; /* Màu chữ phụ */
+  --background-color: #f8f9fa; /* Màu nền chung */
+  --white-color: #ffffff; /* Màu trắng */
+  --border-color: #dee2e6; /* Màu đường viền */
+  --shadow-color: rgba(0, 0, 0, 0.1); /* Màu đổ bóng */
+
+  --font-family-primary: 'Arial', sans-serif;
+  --font-family-heading: 'Helvetica Neue', sans-serif;
+
+  --spacing-sm: 10px;
+  --spacing-md: 20px;
+  --spacing-lg: 40px;
+}
+
+/* =========================================================
+   Thiết lập chung (Reset & Base Styles)
+   ========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-primary);
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--background-color);
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  list-style: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-heading);
+  color: var(--text-color);
+  margin-bottom: var(--spacing-sm);
+}
+
+h1 { font-size: 2.8em; }
+h2 { font-size: 2.2em; }
+h3 { font-size: 1.8em; }
+h4 { font-size: 1.5em; }
+
+.section-title {
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: var(--spacing-sm);
+  color: var(--primary-color);
+}
+
+.section-description {
+  text-align: center;
+  font-size: 1.1em;
+  color: var(--light-text-color);
+  margin-bottom: var(--spacing-lg);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =========================================================
+   Header
+   ========================================================= */
+.main-header {
+  background-color: var(--white-color);
+  color: var(--text-color);
+  padding: var(--spacing-md) 0;
+  box-shadow: 0 2px 5px var(--shadow-color);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.main-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main-header .logo {
+  font-size: 2em;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.main-nav ul {
+  display: flex;
+}
+
+.main-nav ul li {
+  margin-left: var(--spacing-md);
+}
+
+.main-nav ul li a {
+  color: var(--text-color);
+  font-weight: 500;
+  padding: 5px 10px;
+  transition: color 0.3s ease;
+}
+
+.main-nav ul li a:hover,
+.main-nav ul li a.active {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+/* =========================================================
+   Hero Section
+   ========================================================= */
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/static/hero-bg.jpg') no-repeat center center/cover; /* Đường dẫn ảnh nền */
+  color: var(--white-color);
+  padding: 100px 0;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh; /* Chiều cao tối thiểu của section */
+}
+
+.hero-content h2 {
+  font-size: 3.5em;
+  margin-bottom: var(--spacing-md);
+  color: var(--white-color);
+}
+
+.hero-content p {
+  font-size: 1.3em;
+  margin-bottom: var(--spacing-lg);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =========================================================
+   Buttons
+   ========================================================= */
+.btn {
+  display: inline-block;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1em;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+}
+
+.btn-primary:hover {
+  background-color: darken(var(--primary-color), 10%); /* Cần dùng SASS/LESS hoặc JS để làm tối màu */
+  background-color: #0056b3; /* Giá trị tĩnh cho ví dụ */
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background-color: var(--secondary-color);
+  color: var(--white-color);
+  margin-left: var(--spacing-sm);
+}
+
+.btn-secondary:hover {
+  background-color: darken(var(--secondary-color), 10%); /* Cần dùng SASS/LESS hoặc JS để làm tối màu */
+  background-color: #5a6268; /* Giá trị tĩnh cho ví dụ */
+  text-decoration: none;
+}
+
+.btn-submit {
+  width: 100%;
+  max-width: 300px;
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: 1.2em;
+  background-color: var(--accent-color);
+  color: var(--white-color);
+  margin-left: auto;
+  margin-right: auto;
+  display: block; /* Để button có thể dùng max-width và margin auto */
+}
+
+.btn-submit:hover {
+  background-color: #218838; /* Giá trị tĩnh cho ví dụ */
+  text-decoration: none;
+}
+
+/* =========================================================
+   Form Groups & Inputs
+   ========================================================= */
+.form-group {
+  margin-bottom: var(--spacing-md);
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text-color);
+}
+
+.form-group input[type="text"],
+.form-group select {
+  width: 100%;
+  padding: var(--spacing-sm);
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  font-size: 1em;
+  color: var(--text-color);
+  background-color: var(--white-color);
+}
+
+.form-group input[type="text"]:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+/* =========================================================
+   Survey Section
+   ========================================================= */
+.survey-section {
+  padding: var(--spacing-lg) 0;
+  background-color: var(--white-color);
+}
+
+.rating-legend {
+  background-color: #e9f5ff; /* Nền xanh nhạt */
+  border-left: 5px solid var(--primary-color);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+  border-radius: 5px;
+}
+
+.rating-legend strong {
+  color: var(--primary-color);
+  display: block;
+  margin-bottom: var(--spacing-sm);
+  font-size: 1.1em;
+}
+
+.rating-legend ul {
+  list-style: disc; /* Dùng dấu chấm */
+  margin-left: var(--spacing-md);
+  color: var(--light-text-color);
+}
+
+.rating-legend ul li {
+  margin-bottom: 5px;
+}
+
+.survey-questions {
+  display: flex;
+  flex-direction: column; /* xếp thành các hàng */
+  gap: var(--spacing-md); /* khoảng cách giữa các câu hỏi */
+  margin-top: var(--spacing-lg);
+}
+
+.question-group {
+  background-color: var(--white-color);
+  padding: var(--spacing-md);
+  border-radius: 8px;
+  box-shadow: 0 2px 5px var(--shadow-color);
+  display: flex;
+  flex-direction: column;
+}
+
+.question-group .question-text {
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+  color: var(--text-color);
+  flex-grow: 1; /* Để phần text có thể chiếm hết không gian còn lại */
+}
+
+.rating-options {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--spacing-sm);
+}
+
+.rating-options input[type="radio"] {
+  display: none; /* Ẩn radio button mặc định */
+}
+
+.rating-options label {
+  flex: 1;
+  text-align: center;
+  padding: 8px 0;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  color: var(--light-text-color);
+  margin: 0 2px; /* Khoảng cách giữa các label */
+}
+
+.rating-options label:hover {
+  background-color: #e2e6ea;
+  border-color: #c6cace;
+}
+
+/* Highlight selected radio */
+.rating-options input[type="radio"]:checked + label {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.5);
+}
+
+/* =========================================================
+   Results Section
+   ========================================================= */
+.results-section {
+  padding: var(--spacing-lg) 0;
+  background-color: var(--background-color);
+}
+
+.results-summary {
+  background-color: var(--white-color);
+  padding: var(--spacing-lg);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px var(--shadow-color);
+  margin-bottom: var(--spacing-lg);
+  text-align: center;
+}
+
+.results-summary h3 {
+  color: var(--primary-color);
+  margin-bottom: var(--spacing-sm);
+}
+
+.results-summary p {
+  font-size: 1.1em;
+  color: var(--light-text-color);
+  margin-bottom: var(--spacing-md);
+}
+
+.skill-chart {
+  width: 100%;
+  max-width: 600px; /* Giới hạn chiều rộng biểu đồ */
+  height: 400px; /* Chiều cao biểu đồ */
+  margin: var(--spacing-md) auto;
+  background-color: #f0f0f0; /* Placeholder cho biểu đồ */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--light-text-color);
+  border-radius: 5px;
+  border: 1px dashed var(--border-color);
+}
+
+.result-card {
+  background-color: var(--white-color);
+  padding: var(--spacing-md);
+  border-radius: 8px;
+  box-shadow: 0 2px 5px var(--shadow-color);
+  margin-bottom: var(--spacing-md);
+}
+
+.result-card h3 {
+  color: var(--primary-color);
+  margin-bottom: var(--spacing-sm);
+  display: flex;
+  align-items: center;
+}
+
+.result-card h3 i {
+  margin-right: var(--spacing-sm);
+  color: var(--accent-color);
+  font-size: 1.2em;
+}
+
+.result-card ul {
+  list-style: disc; /* Dùng dấu chấm */
+  margin-left: var(--spacing-md);
+  color: var(--light-text-color);
+}
+
+.result-card ul li {
+  margin-bottom: 8px;
+  padding-left: 5px;
+}
+
+.result-card ul li:last-child {
+  margin-bottom: 0;
+}
+
+
+.cta-share {
+  text-align: center;
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background-color: #e9f5ff;
+  border-radius: 8px;
+  border: 1px solid var(--primary-color);
+}
+
+.cta-share p {
+  font-size: 1.1em;
+  margin-bottom: var(--spacing-md);
+  color: var(--text-color);
+}
+
+.cta-share .btn {
+  margin: 0 var(--spacing-sm);
+}
+
+/* =========================================================
+   Footer
+   ========================================================= */
+.main-footer {
+  background-color: var(--text-color);
+  color: var(--white-color);
+  padding: var(--spacing-md) 0;
+  text-align: center;
+  font-size: 0.9em;
+}
+
+.main-footer .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-footer p {
+  margin-bottom: var(--spacing-sm);
+}
+
+.social-links a {
+  color: var(--white-color);
+  font-size: 1.5em;
+  margin: 0 var(--spacing-sm);
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+/* =========================================================
+   Responsive Design
+   ========================================================= */
+@media (max-width: 768px) {
+  .main-header .container {
+    flex-direction: column;
+  }
+
+  .main-header .main-nav {
+    margin-top: var(--spacing-sm);
+  }
+
+  .main-nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .main-nav ul li {
+    margin: 5px var(--spacing-sm);
+  }
+
+  .hero-content h2 {
+    font-size: 2.5em;
+  }
+
+  .hero-content p {
+    font-size: 1em;
+  }
+
+  .section-title {
+    font-size: 2em;
+  }
+
+  .section-description {
+    font-size: 1em;
+  }
+
+  .survey-questions {
+    grid-template-columns: 1fr; /* Một cột trên màn hình nhỏ */
+  }
+
+  .rating-options label {
+    font-size: 0.9em;
+    padding: 6px 0;
+  }
+
+  .cta-share .btn {
+    display: block;
+    width: 80%;
+    margin: var(--spacing-sm) auto;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 { font-size: 2.2em; }
+  h2 { font-size: 1.8em; }
+  h3 { font-size: 1.4em; }
+
+  .hero-section {
+    padding: 80px 0;
+  }
+
+  .hero-content h2 {
+    font-size: 2em;
+  }
+
+  .hero-content p {
+    font-size: 0.9em;
+  }
+
+  .section-title {
+    font-size: 1.8em;
+  }
+
+  .rating-legend ul {
+    margin-left: var(--spacing-sm);
+  }
+
+  .rating-options {
+    flex-wrap: wrap; /* Cho phép các lựa chọn rating xuống dòng */
+    justify-content: center;
+  }
+
+  .rating-options label {
+    flex-basis: 45%; /* 2 cột trên di động */
+    margin: 5px;
+  }
+
+  .main-footer .social-links a {
+    font-size: 1.2em;
+  }
+}

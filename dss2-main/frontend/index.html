@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khảo Sát Kỹ Năng Mềm - Định Hướng Sự Nghiệp Của Bạn</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Thêm link CSS cho các icon nếu muốn -->
+</head>
+<body>
+  <header class="main-header">
+    <div class="container">
+      <h1 class="logo">DSS</h1>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#about">Giới thiệu</a></li>
+          <li><a href="#survey-section">Khảo sát</a></li>
+          <li><a href="#results-section">Kết quả</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero-section" class="hero-section">
+    <div class="container">
+      <div class="hero-content">
+        <h2>Chào mừng bạn đến với Khảo Sát Kỹ Năng Mềm của DSS</h2>
+        <p>Bạn đang tìm kiếm định hướng sự nghiệp và muốn khám phá những kỹ năng mềm nào là cần thiết cho hành trình phía trước? Hãy tham gia khảo sát của chúng tôi để nhận được những gợi ý cá nhân hóa về lộ trình học tập và các cơ hội việc làm phù hợp nhất!</p>
+        <a href="#survey-section" class="btn btn-primary">Bắt đầu khảo sát ngay!</a>
+      </div>
+       
+    </div>
+  </section>
+
+  <section id="survey-section" class="survey-section">
+    <div class="container">
+      <h2 class="section-title">Thông Tin Cá Nhân & Vị Trí Ứng Tuyển</h2>
+      <p class="section-description">Vui lòng điền thông tin dưới đây để chúng tôi có thể đưa ra kết quả chính xác nhất cho bạn.</p>
+
+      <div class="form-group">
+        <label for="fullName">Họ và Tên:</label>
+        <input type="text" id="fullName" placeholder="Nhập họ và tên của bạn" required>
+      </div>
+
+      <div class="form-group">
+        <label for="university">Trường Đại Học Đang Học/Đã Tốt Nghiệp:</label>
+        <input type="text" id="university" placeholder="Ví dụ: Đại học Bách Khoa Hà Nội" required>
+      </div>
+
+      <div class="form-group">
+        <label for="jobSelect">Chọn Vị Trí Ứng Tuyển Mong Muốn:</label>
+        <select id="jobSelect" required>
+          <!-- Options sẽ được load từ script.js -->
+        </select>
+      </div>
+
+      <h2 class="section-title">Đánh Giá Kỹ Năng Mềm Của Bạn</h2>
+      <p class="section-description">Vui lòng đánh giá mức độ tự tin của bạn đối với mỗi kỹ năng từ 1 (Rất yếu) đến 5 (Rất tốt).</p>
+
+      <div class="rating-legend">
+        <strong>Giải thích thang điểm:</strong>
+        <ul>
+          <li><strong>1 - Rất yếu:</strong> Cảm thấy hoàn toàn thiếu hoặc không tự tin về kỹ năng này.</li>
+          <li><strong>2 - Yếu:</strong> Cần cải thiện đáng kể, có ít kinh nghiệm hoặc kiến thức.</li>
+          <li><strong>3 - Trung bình:</strong> Có kiến thức cơ bản và có thể thực hiện được, nhưng cần rèn luyện thêm.</li>
+          <li><strong>4 - Khá:</strong> Tự tin ở mức độ tốt, có thể áp dụng hiệu quả trong nhiều tình huống.</li>
+          <li><strong>5 - Rất tốt:</strong> Hoàn toàn tự tin, có thể dẫn dắt hoặc đào tạo người khác về kỹ năng này.</li>
+        </ul>
+      </div>
+
+      <div id="questions" class="survey-questions">
+        <!-- Các câu hỏi sẽ được load động từ script.js -->
+        <!-- Ví dụ về một loại câu hỏi có thể có: -->
+        <!--
+        <div class="question-group">
+          <p class="question-text">Kỹ năng giải quyết vấn đề:</p>
+          <div class="rating-options">
+            <input type="radio" id="q1_r1" name="q1" value="1"><label for="q1_r1">1</label>
+            <input type="radio" id="q1_r2" name="q1" value="2"><label for="q1_r2">2</label>
+            <input type="radio" id="q1_r3" name="q1" value="3"><label for="q1_r3">3</label>
+            <input type="radio" id="q1_r4" name="q1" value="4"><label for="q1_r4">4</label>
+            <input type="radio" id="q1_r5" name="q1" value="5"><label for="q1_r5">5</label>
+          </div>
+        </div>
+        -->
+      </div>
+
+      <button onclick="submitSurvey()" class="btn btn-submit">Xem Kết Quả Gợi Ý</button>
+    </div>
+  </section>
+
+  <section id="results-section" class="results-section">
+    <div class="container">
+      <h2 class="section-title">Kết Quả Gợi Ý Cá Nhân Hóa</h2>
+      <p class="section-description">Dựa trên câu trả lời của bạn, đây là những gợi ý về kỹ năng, lộ trình học tập và công ty phù hợp.</p>
+
+      <div class="results-summary">
+        <h3>Tổng quan đánh giá của bạn:</h3>
+        <p id="summaryText">Bạn đã thể hiện những điểm mạnh và điểm cần cải thiện trong các kỹ năng mềm.</p>
+        <div id="skillChart" class="skill-chart">
+          <!-- Biểu đồ kỹ năng (có thể dùng thư viện như Chart.js) sẽ hiển thị ở đây -->
+           
+        </div>
+      </div>
+
+      <div class="result-card">
+        <h3><i class="fas fa-lightbulb"></i> Kỹ năng mềm nên phát triển </h3>
+        <ul id="recommendedSkills">
+          <!-- Các kỹ năng nên học sẽ được load từ script.js -->
+        </ul>
+      </div>
+
+      <div class="result-card">
+        <h3><i class="fas fa-building"></i> Các Công Ty Phù Hợp Để Ứng Tuyển</h3>
+        <ul id="suitableCompanies">
+          <!-- Các công ty phù hợp sẽ được load từ script.js -->
+        </ul>
+      </div>
+
+      <div class="result-card">
+        <h3><i class="fas fa-book-open"></i> Lộ Trình Học Tập Gợi Ý</h3>
+        <ul id="learningPaths">
+          <!-- Các lộ trình học tập sẽ được load từ script.js -->
+        </ul>
+      </div>
+
+      <div class="cta-share">
+        <p>Bạn muốn chia sẻ kết quả này hoặc khám phá thêm?</p>
+        <button class="btn btn-secondary"><i class="fas fa-share-alt"></i> Chia sẻ</button>
+        <button class="btn btn-secondary"><i class="fas fa-redo-alt"></i> Làm lại khảo sát</button>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="container">
+      <p>&copy; 2023 DSS. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
